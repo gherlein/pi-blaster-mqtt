@@ -263,4 +263,8 @@ under the MIT License.
     FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
     IN THE SOFTWARE.
 
+## Write-ups
 
+I wrote about this on my blog:
+
+- [I2c Tools for Project RBOT](https://blog.herlein.com/post/i2c-for-robot/)
